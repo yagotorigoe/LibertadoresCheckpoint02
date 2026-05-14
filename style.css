@@ -1,0 +1,202 @@
+/* Reset do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos gerais */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* Container para centralizar e limitar a largura do conteúdo */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto; /* Centraliza a caixa na tela */
+}
+
+/* Cabeçalho */
+.cabecalho {
+  background-color: #111111; /* Preto */
+  color: #d4af37; /* Dourado Libertadores */
+  padding: 50px 0;
+  text-align: center;
+  border-bottom: 5px solid #d4af37;
+}
+
+.cabecalho p {
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+/* Menu */
+.menu {
+  margin-top: 30px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 15px;
+  padding: 10px;
+}
+
+.menu a:hover {
+  color: #d4af37;
+  text-decoration: underline;
+}
+
+/* Seções */
+.secao {
+  padding: 60px 0;
+}
+
+.secao h2 {
+  color: #111111;
+  border-left: 5px solid #d4af37;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+.fundo-claro {
+  background-color: #e9e9e9;
+  border-top: 1px solid #cccccc;
+  border-bottom: 1px solid #cccccc;
+}
+
+/* Imagem */
+.imagem-evento {
+  max-width: 100%;
+  height: auto;
+  border: 4px solid #d4af37;
+  margin: 20px 0;
+  display: block;
+}
+
+/* Lista */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* Card */
+.container-cards {
+  text-align: center; /* Ajuda a centralizar os cards que estão com inline-block */
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-top: 5px solid #d4af37;
+  padding: 20px;
+  margin: 10px;
+  width: 45%; /* Define a largura para caberem 2 lado a lado */
+  display: inline-block; /* Substitui a necessidade do Flexbox para alinhar lado a lado */
+  vertical-align: top;
+  text-align: left;
+}
+
+.card h3 {
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #ffffff;
+}
+
+table, th, td {
+  border: 1px solid #999999;
+}
+
+th {
+  background-color: #111111;
+  color: #d4af37;
+  padding: 15px;
+  text-align: left;
+}
+
+td {
+  padding: 12px;
+  text-align: left;
+}
+
+/* Formulário */
+form {
+  background-color: #ffffff;
+  padding: 30px;
+  border: 1px solid #cccccc;
+  margin-top: 20px;
+}
+
+label {
+  display: block; /* Faz o label ficar em cima do campo */
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Impede que o padding quebre a largura do campo */
+}
+
+.bloco-checkbox {
+  margin-top: 20px;
+}
+
+.bloco-checkbox label {
+  display: inline; /* Mantém o texto do checkbox na mesma linha */
+  font-weight: normal;
+  margin-left: 5px;
+}
+
+button {
+  background-color: #111111;
+  color: #d4af37;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 15px 30px;
+  border: none;
+  cursor: pointer;
+  margin-top: 30px;
+  display: block;
+}
+
+button:hover {
+  background-color: #333333;
+}
+
+/* Rodapé */
+.rodape {
+  background-color: #111111;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 0;
+  border-top: 5px solid #d4af37;
+}
+
+.rodape p {
+  margin-bottom: 5px;
+}

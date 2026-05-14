@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evento Libertadores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container">
+      <h1>Aquecimento Libertadores</h1>
+      <p>O evento oficial para os torcedores antes da grande final.</p>
+
+      <nav class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#atividades">Atividades</a>
+        <a href="#programacao">Programação</a>
+        <a href="#inscricao">Inscrição</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h2>Sobre o evento</h2>
+        <p>Venha participar da nossa Festa da Libertadores! Um dia inteiro de festa para os torcedores, com muita música, história do futebol e o clima de arquibancada.</p>
+
+        <img src="https://images.unsplash.com/photo-1659145180363-16c4f9174b05?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Estádio de futebol" class="imagem-evento">
+
+        <h3>Informações importantes</h3>
+        <ul>
+          <li>Data: 28 de Novembro</li>
+          <li>Horário: das 10h às 18h</li>
+          <li>Local: Praça Principal do Estádio</li>
+          <li>Entrada: 1kg de alimento não perecível</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="atividades" class="secao fundo-claro">
+      <div class="container">
+        <h2>Atividades do evento</h2>
+
+        <article class="card">
+          <h3>Foto com a Taça</h3>
+          <p>Tire uma foto com a réplica oficial da taça da Libertadores da América.</p>
+          <p><strong>Horário:</strong> 10:00 às 17:00</p>
+        </article>
+
+        <article class="card">
+          <h3>Roda de Samba</h3>
+          <p>Música ao vivo para animar as torcidas de todos os times antes do jogo.</p>
+          <p><strong>Horário:</strong> 14:00</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="programacao" class="secao">
+      <div class="container">
+        <h2>Programação</h2>
+
+        <table>
+          <tr>
+            <th>Horário</th>
+            <th>Atividade</th>
+            <th>Local</th>
+          </tr>
+          <tr>
+            <td>10:00</td>
+            <td>Abertura dos portões</td>
+            <td>Entrada Principal</td>
+          </tr>
+          <tr>
+            <td>12:00</td>
+            <td>Sorteio de camisas oficiais</td>
+            <td>Palco Central</td>
+          </tr>
+          <tr>
+            <td>14:00</td>
+            <td>Roda de Samba</td>
+            <td>Tenda das Torcidas</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="inscricao" class="secao fundo-claro">
+      <div class="container">
+        <h2>Inscrição</h2>
+
+        <form action="#">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome">
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="Seu e-mail">
+
+          <label for="time">Time do coração</label>
+          <select id="time" name="time">
+            <option value="palmeiras">Palmeiras</option>
+            <option value="flamengo">Flamengo</option>
+            <option value="sao-paulo">São Paulo</option>
+            <option value="outro">Outro</option>
+          </select>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="2"></textarea>
+
+          <div class="checkbox-grupo">
+            <input type="checkbox" id="confirmacao" name="confirmacao">
+            <label for="confirmacao" class="label-inline">Vou levar 1kg de alimento</label>
+          </div>
+
+          <button type="submit" class="botao-enviar">Confirmar presença</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Desenvolvido por: Yago Hideo RM 569859</p>
+      <p>Disciplina: Front-End Design</p>
+      <p>Turma: 1ESPZ</p>
+    </div>
+  </footer>
+
+</body>
+</html>
